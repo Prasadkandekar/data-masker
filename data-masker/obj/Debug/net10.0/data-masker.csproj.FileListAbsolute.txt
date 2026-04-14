@@ -1,0 +1,14 @@
+C:\Projects\dotnet-projects\data-masker\data-masker\bin\Debug\net10.0\data-masker.exe
+C:\Projects\dotnet-projects\data-masker\data-masker\bin\Debug\net10.0\data-masker.deps.json
+C:\Projects\dotnet-projects\data-masker\data-masker\bin\Debug\net10.0\data-masker.runtimeconfig.json
+C:\Projects\dotnet-projects\data-masker\data-masker\bin\Debug\net10.0\data-masker.dll
+C:\Projects\dotnet-projects\data-masker\data-masker\bin\Debug\net10.0\data-masker.pdb
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.AssemblyInfoInputs.cache
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.AssemblyInfo.cs
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.csproj.CoreCompileInputs.cache
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.dll
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\refint\data-masker.dll
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.pdb
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\data-masker.genruntimeconfig.cache
+C:\Projects\dotnet-projects\data-masker\data-masker\obj\Debug\net10.0\ref\data-masker.dll
